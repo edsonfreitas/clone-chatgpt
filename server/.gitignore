@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+# Build outputs
+dist/
+build/
+# Environment variables
+.env
+.env.local
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+# Coverage reports
+coverage/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
